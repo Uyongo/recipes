@@ -1,7 +1,3 @@
-Absolutely, Josef — here are ukulele‑friendly chords for “Buffalo Soldier” (Bob Marley).  
-I’ll give you the progression only, without any copyrighted lyrics.
-
----
 
 🎸 Ukulele Chords – “Buffalo Soldier” (Reggae pattern)
 

@@ -20,7 +20,7 @@ https://share.google/aimode/jfWYdVUb4l18B7olO
 6. **Check:** Ensure the internal temperature reaches 74°C (165°F) using a meat thermometer.
 
 10/9/26:
-First seasoned the drumstick with an oily suspension of paprika, cumin (I believe), pepper, salt, and stock powder for a few hours. I cooked them, as above, for 22 minutes. In the meantime, I went to pick up L. from nursery. On return, the drumsticks' inside readily reached 74 °C, i.e. I could probably reduce cooking time to 20 minutes. Even so, the drumsticks tasted good, even if ever so slightly dry.
+First seasoned the drumstick with an oily suspension of paprika, cumin (I believe), pepper, salt, and stock powder for a few hours. I cooked them, as above, for 22 minutes. In the meantime, I went had to do something else. On return, the drumsticks' inside readily reached 74 °C, i.e. I could probably reduce cooking time to 20 minutes. Even so, the drumsticks tasted good, even if ever so slightly dry.
 
 11/11/26:
 Cooked 5 chicken drumsticks, after seasoning, in air fryer at 200 °C for 20 minutes. Their inter temperatures, measured straight afterwards, easily reached 74 °C, if not much beyond. That said, some patches on the drumsticks, where the spices were clumping together, I guess, were charred.

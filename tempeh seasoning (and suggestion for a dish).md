@@ -46,17 +46,17 @@ Would you like to adjust the flavor profile of the marinade (e.g., spicy peanut,
 ## For marinating the tempeh:
 - I boiled the short strips (5 x 5 mm thickness) of tempeh fire 7 minutes in little water containing half a chicken stock cube
 - I then drained the tempeh and added it to a sauce of 
-[[- 3 tablespoons of light soy sauce, 
-- 1 tablespoon of balsamic vinegar, 
-- 1 tablespoon of honey
-- about a teaspoon of smoked paprika,
-- 5 or 6 crushed toes of garlic, and
-- 2 teaspoons of umami sauce.]]
+	- 3 tablespoons of light soy sauce, 
+	- 1 tablespoon of balsamic vinegar, 
+	- 1 tablespoon of honey
+	- about a teaspoon of smoked paprika,
+	- 5 or 6 crushed toes of garlic, and
+	- 2 teaspoons of umami sauce.]]
 
 After a few hours of marinating, I fried the tempeh bits in oil in the frying pan for about 8 minutes at the highest heat. The mixture was still rather liquid, i.e. not quite crispy. I could have fried or longer, and I have for a bit, yet after about 10 minutes in total, at most, I took the tempeh out of the pan, still not very crispy. 
 
 I then fried the okrah for several minutes (more than 5). They released a lot of slime 
 
 
-I then fried 300 g of okrah
+I then fried 300 g of okrah - it got slimy very soon. I couldn't continue writing this further as I was interrupted. 
 - 
